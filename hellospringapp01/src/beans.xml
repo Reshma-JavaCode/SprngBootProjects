@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="emp" class="com.pack1.Employee">
+        <property name="eid" value="101"/>
+        <property name="ename" value="Reshma"/>
+        <property name="age" value="28"/>
+    </bean>
+    
+     <bean id="emp2" class="com.pack1.Employee">
+     	<constructor-arg name="eid" value="201"></constructor-arg>
+     	<constructor-arg name="ename" value="Safiya"></constructor-arg>
+     	<constructor-arg name="age" value="25"></constructor-arg>
+    </bean>
+
+</beans>
